@@ -18,6 +18,6 @@ Computer Science student at Baku Higher Oil School. I build data science and AI 
 | [repair-or-recall](https://github.com/amokota/repair-or-recall) | Estimates whether a broken car part will get a free recall within a year | 23% of those rated high got one, against 3.4% overall |
 | [fight-or-pay](https://github.com/amokota/fight-or-pay) | Shows how often parking tickets like yours are dismissed | 47% of those rated high were dismissed, against 24% overall, on 89,221 newer tickets |
 
-**Tools:** Python, SQL, PostgreSQL, pandas, scikit-learn, PyTorch, Tableau, Docker, Git
+**Tools:** Python, SQL, PostgreSQL, SQL Server, pandas, scikit-learn, PyTorch, Tableau, Git
 
 **Languages:** Azerbaijani (C2), Turkish (C2), English (C1)
